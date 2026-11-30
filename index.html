@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101010">
+<meta name="description" content="TikTok Pro project information, release notes and support.">
+<title>TikTok Pro — App Information</title>
+<style>
+:root{color-scheme:dark;--bg:#090a0d;--panel:#14161c;--muted:#a5a8b2;--text:#f7f7fa;--accent:#ff3158;--line:#292c35}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(ellipse at 50% -15%,#38202a 0,transparent 48%),var(--bg);color:var(--text)}
+.wrap{width:min(920px,calc(100% - 32px));margin:auto}.top{padding:22px 0;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+.brand{font-weight:850;letter-spacing:.3px;font-size:20px}.tag{font-size:12px;color:#ffc2ce;border:1px solid #693142;border-radius:99px;padding:4px 10px}
+.hero{text-align:center;padding:72px 0 46px}.mark{width:76px;height:76px;margin:0 auto 20px;border-radius:24px;background:linear-gradient(135deg,#ff3158,#7b35d6);display:grid;place-items:center;font-weight:900;font-size:28px;box-shadow:0 12px 40px #ff31582b}
+h1{font-size:clamp(36px,8vw,58px);line-height:1.08;margin:0 0 16px;letter-spacing:-1.8px}.lead{color:var(--muted);max-width:620px;margin:0 auto 26px}
+.btn{display:inline-block;padding:12px 22px;border-radius:12px;background:#333640;color:#c5c7ce;text-decoration:none;font-weight:700;border:1px solid #484b56;cursor:not-allowed}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0 28px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}.card h2{font-size:17px;margin:0 0 8px}.card p{margin:0;color:var(--muted);font-size:14px}.section{margin:28px 0}.section h2{font-size:22px}.notice{border:1px solid #59452b;background:#211b12;color:#e9d7b6;border-radius:14px;padding:16px;font-size:13px}
+footer{border-top:1px solid var(--line);margin-top:42px;padding:22px 0 36px;color:var(--muted);font-size:12px}
+a{color:#ff9caf}
+</style>
+</head>
+<body>
+<header class="wrap top"><div class="brand">TIKTOK PRO</div><span class="tag">PROJECT WEBSITE</span></header>
+<main class="wrap">
+<section class="hero">
+<div class="mark" aria-hidden="true">TP</div>
+<h1>TikTok Pro</h1>
+<p class="lead">App information, release announcements and support — all in one place.</p>
+<span class="btn" aria-disabled="true">Download not available yet</span>
+</section>
+<section class="grid" aria-label="Project information">
+<article class="card"><h2>App status</h2><p>No verified release has been published on this website yet.</p></article>
+<article class="card"><h2>Version</h2><p>Not published</p></article>
+<article class="card"><h2>Updates</h2><p>Release notes will appear here when an authorized version is available.</p></article>
+</section>
+<section class="section"><h2>Before installing</h2><p class="lead" style="text-align:left;margin:0">Only install software from a publisher you trust. Check the publisher, permissions and file integrity before installing any Android app.</p></section>
+<div class="notice"><strong>Trademark and distribution notice:</strong> This is an independent project page and is not affiliated with, endorsed by, or sponsored by TikTok or ByteDance. The TikTok name and related marks belong to their respective owner. No third-party or modified app file is offered here. Distribution requires the appropriate rights and permissions.</div>
+</main>
+<footer><div class="wrap">© <span id="year"></span> TikTok Pro project. Independent website.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
